@@ -47,7 +47,7 @@ fn = '''def publish_daly_restart_button(client, device_topic, bms):
         logger.warning("Restart requested for Daly2 BMS %s from Home Assistant", bms.name)
         await bms.restart_bms()
 
-    mqtt_client.subscribe(command_topic, qos=2)
+    client.subscribe(command_topic, qos=2)
     _switch_callbacks[command_topic] = restart
 
 
