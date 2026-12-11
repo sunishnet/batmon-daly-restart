@@ -1,7 +1,7 @@
 name: "BatMON Daly Restart Test"
 description: "Monitor various BMS over bluetooth"
 url: https://github.com/sunishnet/batmon-daly-restart
-version: "2.37.1-test1"
+version: "2.37.1-test2"
 slug: "batmon-daly-test"
 init: false
 # Seconds the Supervisor waits after SIGTERM before it kills the container. The
